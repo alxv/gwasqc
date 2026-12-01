@@ -1,5 +1,5 @@
 # GWAS-QC
-![Features](./GWAS%20FLYER%202%20EZ.jpg)
+![Features](./Picture.svg)
 
 **A User-Friendly Quality Control Platform for Genome-Wide Association Studies**
 
