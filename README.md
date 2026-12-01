@@ -1,11 +1,11 @@
-# GWAS-QC
+# GWQC
 ![Features](./Picture.svg)
 
 **A User-Friendly Quality Control Platform for Genome-Wide Association Studies**
 
 GWAS-QC is a powerful, GUI-based resource designed to aid researchers in performing quality control (QC) of genome-wide genotype data. It is specifically designed for researchers without formal bioinformatics training, providing a comprehensive set of features to effectively analyze vast amounts of genomic data without the need for command-line expertise.
 
-# Download-GWAS--QC_v1
+# Download-GWQC_v1.1
 [![Download](https://img.shields.io/badge/Download-GWAS--QC_v1.0-blue?style=for-the-badge&logo=windows)](https://github.com/alxv/gwasqc/releases/tag/gwasqc)
 
 To download the software, click the **Download Button** and you would be able to locate the gwasqc.exe file under asset section.
@@ -25,7 +25,7 @@ As this is an early release intended for evaluation purposes only, we kindly ask
 
 ## Overview
 
-GWAS-QC stands for **Genome-Wide Association Studies - Quality Control**. It streamlines the bioinformatic pipeline into an intuitive graphical user interface (GUI), allowing users to visualize data, identify outliers, and clean datasets efficiently.
+GWQC stands for **Genome-Wide Association Studies - Quality Control**. It streamlines the bioinformatic pipeline into an intuitive graphical user interface (GUI), allowing users to visualize data, identify outliers, and clean datasets efficiently.
 
 ## Key Features
 
@@ -54,8 +54,8 @@ The software performs a wide range of essential QC checks:
 ## Installation
 **Compatibility:** Windows (PC/Laptop) or Mac (Virtual Machine).
 **Important:** Do **NOT** install on network drives.
-1. Download the `GWASQC` software.
-2. Double-click the `gwasqc.exe` file to begin installation.
+1. Download the `GWQC` software.
+2. Double-click the `GWASQC_v2_v2.exe` file to begin installation.
 3. Follow the on-screen instructions. A user manual is available for detailed steps.
 
 ## Getting Started
